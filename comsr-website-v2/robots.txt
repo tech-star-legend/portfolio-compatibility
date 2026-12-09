@@ -3,4 +3,4 @@ Allow: /
 Disallow: /privacy.html
 Disallow: /terms.html
 
-Sitemap: https://www.comsrinfotech.com/sitemap.xml
+Sitemap: https://comsrinfotech.netlify.app/sitemap.xml
